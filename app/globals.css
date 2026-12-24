@@ -169,3 +169,22 @@ footer .logo img { width: 160px; }
 .split > .pic   { aspect-ratio: 3 / 2; }       /* We Stand For, Family, Meeting */
 .stories figure .pic { aspect-ratio: 2 / 1; }  /* Testimonial */
 .person .pic    { width: 80px; flex: none; aspect-ratio: 1; }
+
+/* Mobile and tablet:*/
+@media (max-width: 900px) {
+  .home .hero {
+    min-height: 0;
+    padding-top: 66vw;
+    background: #000;
+  }
+  .home .slide {
+    bottom: auto;
+    height: 66vw;
+    background-size: contain;
+    background-position: center;
+  }
+  .home .dots {
+    top: calc(66vw - 24px);
+    bottom: auto;
+  }
+}
